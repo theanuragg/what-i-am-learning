@@ -7,3 +7,5 @@ https://www.lparmy.com/academy
 
 
 https://x.com/tradetheflow_/status/1990674654298513909?s=20
+
+devops
